@@ -1,6 +1,6 @@
 # gfbmdl-rs
 
-Rust tool for converting Game Freak `.gfbmdl` 3D model files to glTF 2.0 (GLB).
+Rust tool for converting Game Freak [`.gfbmdl`](docs/FORMAT.md) 3D model files to glTF 2.0 (GLB).
 
 ## Features
 
