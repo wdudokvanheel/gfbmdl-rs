@@ -77,10 +77,10 @@ pub fn mat4_from_trs(t: [f32; 3], q: [f32; 4], s: [f32; 3]) -> [f32; 16] {
     let m22 = (1.0 - (xx + yy)) * s[2];
 
     [
-        m00, m10, m20, 0.0, // col0
-        m01, m11, m21, 0.0, // col1
-        m02, m12, m22, 0.0, // col2
-        t[0], t[1], t[2], 1.0, // col3
+        m00, m01, m02, 0.0, // col0: R column 0 * sx
+        m10, m11, m12, 0.0, // col1: R column 1 * sy
+        m20, m21, m22, 0.0, // col2: R column 2 * sz
+        t[0], t[1], t[2], 1.0, // col3: translation
     ]
 }
 
